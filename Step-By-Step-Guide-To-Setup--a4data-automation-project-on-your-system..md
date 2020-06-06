@@ -1,17 +1,19 @@
 # Step-By-Step Guide To Setup  a4data automation project on your system.
 
+https://github.com/haigopi/functional-automation   - Download the Step by step documnet from this url for the screen shots.
+
 ## Pre requisites
 Install all the below 
-a)	You need to signup github account and share the user details to Admin (First time users)
-b)	Java 1.8
-c)	IntelliJ IDEA 2019.1.2 (Community Edition) use the latest version.
-d)	Tortoise GIT
-e)	Gradle  - use the latest version.
+### a)	You need to signup github account and share the user details to Admin (First time users)
+### b)	Java 1.8
+### c)	IntelliJ IDEA 2019.1.2 (Community Edition) use the latest version.
+### d)	Tortoise GIT
+### e)	Gradle  - use the latest version.
 
 ## How to clone the git repository to your local machine
-a)	Go to command prompt
-b)	Create a directory with mentioned name or any name of your choice.
-c)	Go to that directory with cd command like shown. (highlighted yellow)
+### a)	Go to command prompt
+### b)	Create a directory with mentioned name or any name of your choice.
+### c)	Go to that directory with cd command like shown. (highlighted yellow)
 
 	
  
