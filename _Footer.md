@@ -8,5 +8,5 @@ count of packages where delivery number starts with shipments
 count of Freight Charges by Carrier Identifier  
 count of packages where plant identifier is1314
 count of packages where plant identifier = 1314
- list of charges where freight charges are more than 100
+list of charges where freight charges are more than 100
   
