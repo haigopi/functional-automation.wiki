@@ -1,6 +1,6 @@
 Here are some sample queries that you can refer to. 
 
-list of packages
+**list of packages**
 list of packages where plant identifier starts with 12
 list of packages where plant identifier ends with 12
 list of packages where delivery num ends with 001
